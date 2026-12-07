@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:sarvesh . R ** | | **Reg. No.:26013036** | |
+| **Name:Sri jayakrishna E ** | | **Reg. No.:212225240158* | |
 |---|---|---|---|
-| **Date:27/11/26** | | **Batch / Section:26ODJo84** | |
+| **Date:27/11/26** |
 
 ---
 
